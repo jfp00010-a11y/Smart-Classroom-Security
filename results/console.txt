@@ -1,0 +1,84 @@
+Commands:
+  H
+  M
+  A
+  S
+  I
+  O
+  C
+  G
+  E
+  T
+  P
+  U
+  L
+  R
+  Q
+
+
+==================== SMART LOCK DASHBOARD ====================
+STATE: LOCKED             | Door: CLOSED | Power: OK  | UPS_AVAIL: YES | UPS_ACTIVE: NO 
+TeacherPresent: NO  | Tamper: NO  | Emergency: NO 
+Outputs -> UnlockCmd: NO  | Alarm: NO  | TailgateAlert: NO 
+LastBadge: (none)
+Policy -> require_teacher_for_students: TRUE
+==============================================================
+
+> 
+==================== SMART LOCK DASHBOARD ====================
+STATE: LOCKED             | Door: CLOSED | Power: OK  | UPS_AVAIL: YES | UPS_ACTIVE: NO 
+TeacherPresent: NO  | Tamper: NO  | Emergency: NO 
+Outputs -> UnlockCmd: NO  | Alarm: NO  | TailgateAlert: NO 
+LastBadge: (none)
+Policy -> require_teacher_for_students: TRUE
+==============================================================
+
+> Enter badge ID: [t=000002] STATE      No teacher
+
+==================== SMART LOCK DASHBOARD ====================
+STATE: LOCKED             | Door: CLOSED | Power: OK  | UPS_AVAIL: YES | UPS_ACTIVE: NO 
+TeacherPresent: NO  | Tamper: NO  | Emergency: NO 
+Outputs -> UnlockCmd: NO  | Alarm: NO  | TailgateAlert: NO 
+LastBadge: S-101
+Policy -> require_teacher_for_students: TRUE
+==============================================================
+
+> Enter badge ID: [t=000003] STATE      Teacher override
+
+==================== SMART LOCK DASHBOARD ====================
+STATE: UNLOCKED           | Door: CLOSED | Power: OK  | UPS_AVAIL: YES | UPS_ACTIVE: NO 
+TeacherPresent: YES | Tamper: NO  | Emergency: NO 
+Outputs -> UnlockCmd: YES | Alarm: NO  | TailgateAlert: NO 
+LastBadge: T-DEMO
+Policy -> require_teacher_for_students: TRUE
+==============================================================
+
+> Enter badge ID: [t=000004] STATE      Authorized
+
+==================== SMART LOCK DASHBOARD ====================
+STATE: UNLOCKED           | Door: CLOSED | Power: OK  | UPS_AVAIL: YES | UPS_ACTIVE: NO 
+TeacherPresent: YES | Tamper: NO  | Emergency: NO 
+Outputs -> UnlockCmd: YES | Alarm: NO  | TailgateAlert: NO 
+LastBadge: S-101
+Policy -> require_teacher_for_students: TRUE
+==============================================================
+
+> 
+==================== SMART LOCK DASHBOARD ====================
+STATE: TAMPER_LOCKDOWN    | Door: CLOSED | Power: OK  | UPS_AVAIL: YES | UPS_ACTIVE: NO 
+TeacherPresent: YES | Tamper: YES | Emergency: NO 
+Outputs -> UnlockCmd: NO  | Alarm: YES | TailgateAlert: NO 
+LastBadge: S-101
+Policy -> require_teacher_for_students: TRUE
+==============================================================
+
+> 
+==================== SMART LOCK DASHBOARD ====================
+STATE: EMERGENCY          | Door: CLOSED | Power: OK  | UPS_AVAIL: YES | UPS_ACTIVE: NO 
+TeacherPresent: YES | Tamper: YES | Emergency: YES
+Outputs -> UnlockCmd: YES | Alarm: YES | TailgateAlert: NO 
+LastBadge: S-101
+Policy -> require_teacher_for_students: TRUE
+==============================================================
+
+> 
