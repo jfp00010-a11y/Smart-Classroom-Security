@@ -1,0 +1,9 @@
+#pragma once
+
+// Copy this file to site_config.h and fill in the four values locally.
+// Enter each radio address using the format your paired Bluetooth module expects.
+// Choose two distinct four-key codes for the prototype keypad.
+#define STUDENT_RADIO_ADDRESS "REPLACE_WITH_STUDENT_ADDRESS"
+#define TEACHER_RADIO_ADDRESS "REPLACE_WITH_TEACHER_ADDRESS"
+#define NORMAL_KEYPAD_CODE "REPLACE_WITH_NORMAL_CODE"
+#define MASTER_KEYPAD_CODE "REPLACE_WITH_MASTER_CODE"
